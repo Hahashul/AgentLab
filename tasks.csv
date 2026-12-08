@@ -1,0 +1,61 @@
+id,category,task,expected,tools
+1,calculator,What is 1924 * 509 + 4606?,983922,calculator
+2,calculator,What is 4112 * 3757 + 2386?,15451170,calculator
+3,calculator,What is 1779 * 9035 + 1524?,16074789,calculator
+4,calculator,What is 9774 * 7012 + 620?,68535908,calculator
+5,calculator,What is 588 * 1635 + 3682?,965062,calculator
+6,calculator,What is 3911 * 8379 + 9963?,32780232,calculator
+7,calculator,What is 534 * 9295 + 3357?,4966887,calculator
+8,calculator,What is 9028 * 6973 + 3711?,62955955,calculator
+9,calculator,What is 7459 * 9754 + 4657?,72759743,calculator
+10,calculator,What is 206 * 2715 + 7024?,566314,calculator
+11,calculator,What is 5674 * 4652 + 2647?,26398095,calculator
+12,calculator,What is 3627 * 5614 + 1774?,20363752,calculator
+13,calculator,What is 1619 * 6324 + 1684?,10240240,calculator
+14,calculator,What is 5981 * 5735 + 9991?,34311026,calculator
+15,calculator,What is 4433 * 811 + 7627?,3602790,calculator
+16,converter,Convert 551 km to mile.,342.3755,unit_converter
+17,converter,Convert 129 ft to m.,39.3192,unit_converter
+18,converter,Convert 389 inch to cm.,988.06,unit_converter
+19,converter,Convert 82 lb to kg.,37.1946,unit_converter
+20,converter,Convert 567 kg to lb.,1250.021,unit_converter
+21,converter,Convert 302 km to mile.,187.6541,unit_converter
+22,converter,Convert 851 ft to m.,259.3848,unit_converter
+23,converter,Convert 645 inch to cm.,1638.3,unit_converter
+24,converter,Convert 635 lb to kg.,288.0312,unit_converter
+25,converter,Convert 884 kg to lb.,1948.8864,unit_converter
+26,converter,Convert 372 km to mile.,231.1501,unit_converter
+27,converter,Convert 593 ft to m.,180.7464,unit_converter
+28,converter,Convert 198 inch to cm.,502.92,unit_converter
+29,converter,Convert 723 lb to kg.,327.9473,unit_converter
+30,converter,Convert 73 kg to lb.,160.9375,unit_converter
+31,csv,"In students.csv, what is the average marks?",75.2,csv_summary
+32,csv,"In students.csv, what is the lowest marks?",54.0,csv_summary
+33,csv,"In students.csv, what is the highest marks?",91.0,csv_summary
+34,csv,"In students.csv, what is the total marks?",376.0,csv_summary
+35,csv,How many marks entries are in students.csv?,5.0,csv_summary
+36,csv,"In students.csv, what is the average attendance?",85.2,csv_summary
+37,csv,"In students.csv, what is the lowest attendance?",70.0,csv_summary
+38,csv,"In students.csv, what is the highest attendance?",95.0,csv_summary
+39,csv,"In students.csv, what is the total attendance?",426.0,csv_summary
+40,csv,How many attendance entries are in students.csv?,5.0,csv_summary
+41,multi,A rope is 17 * 96 feet long. What is that in metres?,497.4336,calculator+unit_converter
+42,multi,A rope is 41 * 49 feet long. What is that in metres?,612.3432,calculator+unit_converter
+43,multi,A rope is 22 * 41 feet long. What is that in metres?,274.9296,calculator+unit_converter
+44,multi,A rope is 24 * 60 feet long. What is that in metres?,438.912,calculator+unit_converter
+45,multi,A rope is 47 * 70 feet long. What is that in metres?,1002.792,calculator+unit_converter
+46,multi,A rope is 93 * 58 feet long. What is that in metres?,1644.0912,calculator+unit_converter
+47,multi,A rope is 32 * 59 feet long. What is that in metres?,575.4624,calculator+unit_converter
+48,multi,A rope is 57 * 38 feet long. What is that in metres?,660.1968,calculator+unit_converter
+49,multi,A rope is 97 * 46 feet long. What is that in metres?,1360.0176,calculator+unit_converter
+50,multi,A rope is 99 * 94 feet long. What is that in metres?,2836.4688,calculator+unit_converter
+51,multi,Multiply the average marks in students.csv by 90.,6768.0,csv_summary+calculator
+52,multi,Multiply the average marks in students.csv by 81.,6091.2,csv_summary+calculator
+53,multi,Multiply the average marks in students.csv by 33.,2481.6,csv_summary+calculator
+54,multi,Multiply the average attendance in students.csv by 61.,5197.2,csv_summary+calculator
+55,multi,Multiply the average attendance in students.csv by 94.,8008.8,csv_summary+calculator
+56,multi,Multiply the average marks in students.csv by 54.,4060.8,csv_summary+calculator
+57,multi,Multiply the average marks in students.csv by 42.,3158.4,csv_summary+calculator
+58,multi,Multiply the average marks in students.csv by 53.,3985.6,csv_summary+calculator
+59,multi,Multiply the average attendance in students.csv by 47.,4004.4,csv_summary+calculator
+60,multi,Multiply the average marks in students.csv by 40.,3008.0,csv_summary+calculator
