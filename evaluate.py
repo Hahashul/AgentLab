@@ -18,24 +18,24 @@ def correct(answer, expected):
     if not found:
         return False
     value = float(found[-1].replace(",", ""))
-    return abs(value - expected) <= max(0.01, abs(expected) * 0.0001)
+    limit = 0 if float(expected).is_integer() else 0.01
+    return abs(value - expected) <= limit
 
-
-tasks = pd.read_csv("tasks.csv").head(int(sys.argv[1]) if len(sys.argv) > 1 else 60)
+tasks = pd.read_csv("tasks.csv").head(int(sys.argv[1]) if len(sys.argv) > 1 else 1000)
 done = pd.read_csv(OUT).to_dict("records") if os.path.exists(OUT) else []
 seen = {(r["id"], r["mode"]) for r in done}
 data = open("data/students.csv").read()
 os.makedirs("results", exist_ok=True)
 
 for t in tasks.itertuples():
-    for use_tools in (False, True):
-        mode = "agent" if use_tools else "direct"
+    for mode in ("direct", "agent", "required"):
+        use_tools = mode != "direct"
         if (t.id, mode) in seen:
             continue
         prompt = t.task + FORMAT
         if not use_tools and "students.csv" in t.task:
             prompt += "\nContents of students.csv:\n" + data  # fair baseline
-        run = log_run(prompt, use_tools)
+        run = log_run(prompt, use_tools, mode == "required")
         if "rate_limit" in str(run.get("error", "")).lower():
             sys.exit("Rate limit hit. Wait a few minutes, then rerun.")
         used = {c["tool"] for c in json.loads(run.get("tool_calls", "[]"))}

@@ -12,12 +12,12 @@ FIELDS = ["time", "model", "mode", "task", "answer", "tool_calls",
           "tool_results", "tokens", "seconds", "error"]
 
 
-def log_run(task: str, use_tools: bool) -> dict:
+def log_run(task: str, use_tools: bool, require: bool = False) -> dict:
     row = {"time": datetime.now().isoformat(timespec="seconds"),
-           "model": agent.MODEL, "mode": "agent" if use_tools else "direct",
+           "model": agent.MODEL, "mode": "required" if require else "agent" if use_tools else "direct",
            "task": task}
     try:
-        out = agent.run(task, use_tools)
+        out = agent.run(task, use_tools, require)
         for key in ("tool_calls", "tool_results"):
             out[key] = json.dumps(out[key])
         row.update(out)

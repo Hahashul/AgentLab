@@ -59,3 +59,23 @@ id,category,task,expected,tools
 58,multi,Multiply the average marks in students.csv by 53.,3985.6,csv_summary+calculator
 59,multi,Multiply the average attendance in students.csv by 47.,4004.4,csv_summary+calculator
 60,multi,Multiply the average marks in students.csv by 40.,3008.0,csv_summary+calculator
+61,hard,What is 6279418 * 4567281 - 9179? Give the exact integer.,28679866513279,calculator
+62,hard,What is 7637601 * 8698256 - 3340? Give the exact integer.,66433808720516,calculator
+63,hard,What is 5443951 * 3342608 - 5040? Give the exact integer.,18196994159168,calculator
+64,hard,What is 5408072 * 8187926 - 7543? Give the exact integer.,44280893331129,calculator
+65,hard,What is 7073292 * 4679591 - 3266? Give the exact integer.,33100113580306,calculator
+66,hard,What is 9548432 * 9279821 - 2489? Give the exact integer.,88607739788183,calculator
+67,hard,What is 1790481 * 2839607 - 3504? Give the exact integer.,5084262377463,calculator
+68,hard,What is 3684052 * 8082668 - 2040? Give the exact integer.,29776969208696,calculator
+69,hard,What is 7455324 * 7402509 - 8668? Give the exact integer.,55188102999248,calculator
+70,hard,What is 9877065 * 5218028 - 1188? Give the exact integer.,51538801726632,calculator
+71,hard,What is 2921859 * 5476583 - 6573? Give the exact integer.,16001803321224,calculator
+72,hard,What is 2871534 * 5924115 - 8123? Give the exact integer.,17011297634287,calculator
+73,hard,What is 3653446 * 8612220 - 1053? Give the exact integer.,31464280709067,calculator
+74,hard,What is 5418934 * 9398441 - 3927? Give the exact integer.,50929531477967,calculator
+75,hard,What is 9517485 * 2785277 - 5889? Give the exact integer.,26508832062456,calculator
+76,hard,What is 9517169 * 4337174 - 3504? Give the exact integer.,41277617936902,calculator
+77,hard,What is 7273233 * 3710343 - 9837? Give the exact integer.,26986189139082,calculator
+78,hard,What is 9897858 * 1009594 - 6310? Give the exact integer.,9992818043342,calculator
+79,hard,What is 9197443 * 1326765 - 2832? Give the exact integer.,12202845459063,calculator
+80,hard,What is 7089806 * 6159230 - 4923? Give the exact integer.,43667745804457,calculator

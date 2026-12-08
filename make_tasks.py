@@ -42,7 +42,13 @@ for _ in range(10):
     mean = tools.csv_summary("students.csv", column)["result"]["mean"]
     add("multi", f"Multiply the average {column} in students.csv by {k}.",
         mean * k, "csv_summary+calculator")
-
+    
+for _ in range(20):
+    a, b = (random.randint(1000000, 9999999) for _ in range(2))
+    c = random.randint(1000, 9999)
+    add("hard", f"What is {a} * {b} - {c}? Give the exact integer.",
+        a * b - c, "calculator")
+    
 with open("tasks.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["id", "category", "task", "expected", "tools"])
