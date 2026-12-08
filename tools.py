@@ -39,6 +39,11 @@ UNITS = {
 
 def unit_converter(value: float, from_unit: str, to_unit: str) -> dict:
     """Convert length (m, km, cm, mm, mile, ft, inch) or mass (kg, g, lb)."""
+    aliases = {"miles": "mile", "inches": "inch", "feet": "ft", "foot": "ft",
+               "meters": "m", "metres": "m", "kilometers": "km",
+               "kilometres": "km", "pounds": "lb", "lbs": "lb", "grams": "g"}
+    from_unit = aliases.get(from_unit.lower(), from_unit.lower())
+    to_unit = aliases.get(to_unit.lower(), to_unit.lower())
     for table in UNITS.values():
         if from_unit in table and to_unit in table:
             return {"ok": True, "result": value * table[from_unit] / table[to_unit]}
