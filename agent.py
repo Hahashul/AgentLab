@@ -25,9 +25,15 @@ def unit_converter(value: float, from_unit: str, to_unit: str) -> dict:
     return tools.unit_converter(value, from_unit, to_unit)
 
 
+@tool
+def csv_summary(filename: str, column: str) -> dict:
+    """Stats for a numeric column. Files: students.csv (name, marks, attendance)."""
+    return tools.csv_summary(filename, column)
+
+
 def run(task: str, use_tools: bool = True) -> dict:
     llm = ChatGroq(model=MODEL, temperature=0)
-    agent = create_agent(llm, [calculator, unit_converter] if use_tools else [])
+    agent = create_agent(llm, [calculator, unit_converter, csv_summary] if use_tools else [])
     start = time.time()
     messages = agent.invoke({"messages": [("user", task)]},
                             {"recursion_limit": 12})["messages"]

@@ -2,6 +2,9 @@
 import ast
 import math
 import operator
+import os
+
+import pandas as pd
 
 OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
        ast.Div: operator.truediv, ast.Mod: operator.mod, ast.Pow: operator.pow,
@@ -48,6 +51,16 @@ def unit_converter(value: float, from_unit: str, to_unit: str) -> dict:
         if from_unit in table and to_unit in table:
             return {"ok": True, "result": value * table[from_unit] / table[to_unit]}
     return {"ok": False, "error": f"cannot convert {from_unit} to {to_unit}"}
+
+
+def csv_summary(filename: str, column: str) -> dict:
+    """Count, mean, min, max and sum of a numeric column in data/."""
+    try:
+        data = pd.read_csv(os.path.join("data", os.path.basename(filename)))[column]
+        stats = data.agg(["count", "mean", "min", "max", "sum"])
+        return {"ok": True, "result": {k: float(v) for k, v in stats.items()}}
+    except Exception as e:
+        return {"ok": False, "error": str(e)}
 
 
 if __name__ == "__main__":
